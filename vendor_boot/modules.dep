@@ -126,6 +126,7 @@
 /lib/modules/mtk-scpsys.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
 /lib/modules/ufs-mediatek-dbg.ko: /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/sec_debug.ko /lib/modules/aee_aed.ko
 /lib/modules/iommu_secure.ko:
+/lib/modules/usb_meta.ko:
 /lib/modules/zsmalloc.ko:
 /lib/modules/sec-rng.ko:
 /lib/modules/mtk_pd_adapter.ko: /lib/modules/adapter_class.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
