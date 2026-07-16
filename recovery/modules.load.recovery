@@ -1,3 +1,4 @@
+bootprof.ko
 sec_debug.ko
 sec_extra_info.ko
 mrdump.ko
@@ -176,6 +177,7 @@ twofish_generic.ko
 blk-sec-common.ko
 blk-sec-stats.ko
 ssg.ko
+bootprof.ko
 sec_debug.ko
 sec_extra_info.ko
 mrdump.ko
