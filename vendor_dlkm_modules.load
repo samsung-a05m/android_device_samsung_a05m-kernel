@@ -154,7 +154,6 @@ mtk_jpeg.ko
 atf_logger.ko
 uload_ind.ko
 load_track.ko
-mtk_perf_common.ko
 mtk_perf_ioctl.ko
 powerhal_cpu_ctrl.ko
 touch_boost.ko
@@ -172,8 +171,5 @@ cfg80211.ko
 mac80211.ko
 mddp.ko
 arm_dsu_pmu.ko
-cpufreq_sugov_ext.ko
-scheduler.ko
 widevine_driver.ko
 input_booster_lkm.ko
-task_turbo.ko
